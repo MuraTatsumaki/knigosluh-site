@@ -24,14 +24,14 @@
 <li><b>Доступ.</b> Используется разрешение <code>drive.file</code>: приложение видит и меняет только файлы, которые создало само. Остальные файлы на Диске ему недоступны.</li>
 <li><b>Что отправляется.</b> Архив с текстами книг, обложками, местами чтения, закладками, статистикой, документами и настройками. Он ложится в папку «Книгослух» на вашем Диске. Аудиофайлы и ключи облачных голосов в архив не входят.</li>
 <li><b>Что запоминается.</b> Адрес подключённого аккаунта. Он хранится на телефоне, чтобы показать его в настройках и обращаться к нужному Диску.</li>
-<li><b>Для чего.</b> Только для резервных копий и восстановления. Данные не продаются, не передаются третьим лицам, не используются для рекламы и обучения ИИ.</li>
+<li><b>Для чего.</b> Только для резервных копий и восстановления. Данные не продаются, не используются для рекламы и обучения ИИ и не передаются третьим лицам, кроме облачного голоса, если вы сами его включили (см. ниже).</li>
 <li><b>Как защищено.</b> Вход выполняет Google, пароль приложение не видит. Данные передаются по зашифрованному соединению (HTTPS).</li>
 <li><b>Как удалить.</b> Хранятся три последние автоматические копии, старые уходят в корзину Диска. Удалить копии можно в самом Google Диске. Доступ отключается в настройках приложения или на странице <a href="https://myaccount.google.com/connections">подключений аккаунта Google</a>.</li>
 </ul>
 <p>Использование сведений, полученных через API Google, соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy">правилам Google API Services User Data Policy</a>, включая требования ограниченного использования (Limited Use).</p>
 
 <h2>Облачные голоса</h2>
-<p>По умолчанию книгу читает голос, установленный на телефоне. Если вы сами выбрали облачный голос и ввели свой ключ, отрывки текста для озвучки отправляются выбранному сервису: OpenAI, ElevenLabs, Google или Яндекс. Он обрабатывает их по своим правилам. Ключ хранится в защищённом хранилище телефона и передаётся только этому сервису. Данные с Google Диска для этого не используются.</p>
+<p>По умолчанию книгу читает голос, установленный на телефоне. Если вы сами выбрали облачный голос и ввели свой ключ, отрывки текста для озвучки отправляются выбранному сервису: OpenAI, ElevenLabs, Google или Яндекс. Он обрабатывает их по своим правилам. Ключ хранится в защищённом хранилище телефона и передаётся только этому сервису. Так же будет и с книгой, восстановленной из копии, если вы включите для неё облачный голос.</p>
 
 <h2>Удаление данных</h2>
 <p>Если удалить приложение, удаляются и его внутренние данные. Копии в папке «Загрузки» и на Google Диске остаются, пока вы не удалите их сами.</p>
@@ -57,14 +57,14 @@
 <li><b>Access.</b> The app uses the <code>drive.file</code> scope: it can see and change only the files it created itself.</li>
 <li><b>What is sent.</b> An archive with book texts, covers, reading positions, bookmarks, statistics, documents and settings, saved to a folder on your own Drive. Audio files and cloud voice keys are not included.</li>
 <li><b>What is remembered.</b> The address of the connected account, stored on the phone to show it in the settings and to reach the right Drive.</li>
-<li><b>Purpose.</b> Backup and restore only. The data is not sold, not shared with third parties and not used for advertising or AI training.</li>
+<li><b>Purpose.</b> Backup and restore only. The data is not sold, not used for advertising or AI training, and not shared with third parties, except a cloud voice service if you turn one on yourself (see below).</li>
 <li><b>Protection.</b> Sign-in is handled by Google and the app never sees your password. Data is sent over an encrypted connection (HTTPS).</li>
 <li><b>Retention and deletion.</b> The three latest automatic copies are kept and older ones go to the Drive trash. You can delete copies in Google Drive, and revoke access in the app settings or on your <a href="https://myaccount.google.com/connections">Google Account connections page</a>.</li>
 </ul>
 <p>Knigosluh's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Cloud voices</h2>
-<p>By default, books are read by a voice installed on the phone. If you choose a cloud voice and enter your own key, the text passages to be read are sent to the service you chose: OpenAI, ElevenLabs, Google or Yandex, which processes them under its own terms. The key is kept in the phone's secure storage and is sent only to that service. Google Drive data is not used for this.</p>
+<p>By default, books are read by a voice installed on the phone. If you choose a cloud voice and enter your own key, the text passages to be read are sent to the service you chose: OpenAI, ElevenLabs, Google or Yandex, which processes them under its own terms. The key is kept in the phone's secure storage and is sent only to that service. The same applies to a book restored from a backup if you turn on a cloud voice for it.</p>
 
 <h2>Deleting data</h2>
 <p>Uninstalling the app removes its internal data. Copies in the Downloads folder and on Google Drive remain until you delete them.</p>
